@@ -2,6 +2,8 @@
 
 > Descripción breve del proyecto en una o dos líneas: qué hace y para quién es.
 
+**Web:** https://javierherreria.github.io/p09-ai-landing-page/
+
 ![Estado](https://img.shields.io/badge/estado-en%20desarrollo-yellow)
 ![Licencia](https://img.shields.io/badge/licencia-MIT-blue)
 ![Versión](https://img.shields.io/badge/versión-1.0.0-green)
